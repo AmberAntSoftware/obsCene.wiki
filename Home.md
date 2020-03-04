@@ -1,5 +1,8 @@
 Welcome to the obsCene wiki
 ==
-
+>
 Welcome to the third level of abstraction away from the machine.
-System allocator -> custom allocator -> **container**
+>
+System allocators -> custom allocators -> containers
+>
+>
